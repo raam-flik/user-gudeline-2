@@ -1,0 +1,3763 @@
+[
+  {
+    "page": "home",
+    "url": "/",
+    "currentUrl": "https://merchant.flik.co.id/",
+    "buttons": [
+      {
+        "text": "",
+        "id": "",
+        "className": "",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 12,
+        "y": 20,
+        "width": 24,
+        "height": 28
+      },
+      {
+        "text": "Beli Kredit",
+        "id": "",
+        "className": "flik-button flik-button-sm !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1339,
+        "y": 17,
+        "width": 89,
+        "height": 32
+      },
+      {
+        "text": "Produk Kami",
+        "id": "",
+        "className": "flik-button flik-button-sm flex items-center gap-2 !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1454,
+        "y": 17,
+        "width": 128,
+        "height": 32
+      },
+      {
+        "text": "",
+        "id": "menuSettingButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1615,
+        "y": 21,
+        "width": 24,
+        "height": 24
+      },
+      {
+        "text": "Flik Sanity Store",
+        "id": "menuProfileButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1711,
+        "y": 21,
+        "width": 193,
+        "height": 24
+      },
+      {
+        "text": "Jumlah transaksi",
+        "id": "",
+        "className": "border-[#1A56DB] bg-[#EBF5FF] text-[#1A56DB] flex items-center justify-start gap-2.5 rounded-bl-lg r",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1633,
+        "y": 409,
+        "width": 140,
+        "height": 40
+      },
+      {
+        "text": "Total GMV",
+        "id": "",
+        "className": "text-[#9CA3AF] flex items-center justify-start gap-2.5 rounded-br-lg rounded-tr-lg bg-gray-50 px-4 p",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1773,
+        "y": 409,
+        "width": 98,
+        "height": 40
+      }
+    ],
+    "inputs": [],
+    "tables": [],
+    "links": []
+  },
+  {
+    "page": "dashboard",
+    "url": "/dashboard/",
+    "currentUrl": "https://merchant.flik.co.id/dashboard/",
+    "buttons": [
+      {
+        "text": "",
+        "id": "",
+        "className": "",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 12,
+        "y": 20,
+        "width": 24,
+        "height": 28
+      },
+      {
+        "text": "Beli Kredit",
+        "id": "",
+        "className": "flik-button flik-button-sm !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1339,
+        "y": 17,
+        "width": 89,
+        "height": 32
+      },
+      {
+        "text": "Produk Kami",
+        "id": "",
+        "className": "flik-button flik-button-sm flex items-center gap-2 !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1454,
+        "y": 17,
+        "width": 128,
+        "height": 32
+      },
+      {
+        "text": "",
+        "id": "menuSettingButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1615,
+        "y": 21,
+        "width": 24,
+        "height": 24
+      },
+      {
+        "text": "Flik Sanity Store",
+        "id": "menuProfileButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1711,
+        "y": 21,
+        "width": 193,
+        "height": 24
+      },
+      {
+        "text": "",
+        "id": "headlessui-popover-button-v-0-0",
+        "className": "focus:outline-none",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1514,
+        "y": 93,
+        "width": 16,
+        "height": 16
+      }
+    ],
+    "inputs": [],
+    "tables": [],
+    "links": []
+  },
+  {
+    "page": "saldo",
+    "url": "/saldo/",
+    "currentUrl": "https://merchant.flik.co.id/saldo/",
+    "buttons": [
+      {
+        "text": "",
+        "id": "",
+        "className": "",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 12,
+        "y": 20,
+        "width": 24,
+        "height": 28
+      },
+      {
+        "text": "Beli Kredit",
+        "id": "",
+        "className": "flik-button flik-button-sm !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1339,
+        "y": 17,
+        "width": 89,
+        "height": 32
+      },
+      {
+        "text": "Produk Kami",
+        "id": "",
+        "className": "flik-button flik-button-sm flex items-center gap-2 !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1454,
+        "y": 17,
+        "width": 128,
+        "height": 32
+      },
+      {
+        "text": "",
+        "id": "menuSettingButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1615,
+        "y": 21,
+        "width": 24,
+        "height": 24
+      },
+      {
+        "text": "Flik Sanity Store",
+        "id": "menuProfileButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1711,
+        "y": 21,
+        "width": 193,
+        "height": 24
+      },
+      {
+        "text": "Beli Kredit",
+        "id": "",
+        "className": "flik-button flex flex-row gap-2",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 743,
+        "y": 95,
+        "width": 134,
+        "height": 41
+      },
+      {
+        "text": "Cairkan Dana",
+        "id": "",
+        "className": "flik-button-outline inline-flex items-center gap-2 disabled:opacity-50",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 893,
+        "y": 95,
+        "width": 157,
+        "height": 42
+      },
+      {
+        "text": "Pengaturan Akun",
+        "id": "",
+        "className": "flik-button-light flex flex-row items-center",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1710,
+        "y": 95,
+        "width": 178,
+        "height": 42
+      },
+      {
+        "text": "Tipe Transaksi",
+        "id": "",
+        "className": "flik-button-secondary relative flex h-[46px] w-full items-center gap-2 truncate border pl-3.5 pr-7 t",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1561,
+        "y": 196,
+        "width": 200,
+        "height": 46
+      },
+      {
+        "text": "Export",
+        "id": "",
+        "className": "flik-button flex w-full items-center justify-center gap-2 !py-[13px] md:w-auto md:justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1769,
+        "y": 196,
+        "width": 111,
+        "height": 46
+      }
+    ],
+    "inputs": [
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "text",
+        "name": "",
+        "placeholder": "Cari data order",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "filterDateButton",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      }
+    ],
+    "tables": [],
+    "links": []
+  },
+  {
+    "page": "personalisasi-checkout",
+    "url": "/flik-checkout/personalisasi-checkout/",
+    "currentUrl": "https://merchant.flik.co.id/flik-checkout/personalisasi-checkout/",
+    "buttons": [
+      {
+        "text": "",
+        "id": "",
+        "className": "",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 12,
+        "y": 20,
+        "width": 24,
+        "height": 28
+      },
+      {
+        "text": "Beli Kredit",
+        "id": "",
+        "className": "flik-button flik-button-sm !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1324,
+        "y": 17,
+        "width": 89,
+        "height": 32
+      },
+      {
+        "text": "Produk Kami",
+        "id": "",
+        "className": "flik-button flik-button-sm flex items-center gap-2 !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1439,
+        "y": 17,
+        "width": 128,
+        "height": 32
+      },
+      {
+        "text": "",
+        "id": "menuSettingButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1600,
+        "y": 21,
+        "width": 24,
+        "height": 24
+      },
+      {
+        "text": "Flik Sanity Store",
+        "id": "menuProfileButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1696,
+        "y": 21,
+        "width": 193,
+        "height": 24
+      },
+      {
+        "text": "Appearance",
+        "id": "headlessui-disclosure-button-v-0-0",
+        "className": "flex w-full justify-between hover:cursor-pointer",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 261,
+        "y": 92,
+        "width": 1059,
+        "height": 28
+      },
+      {
+        "text": "Payment Method",
+        "id": "headlessui-disclosure-button-v-0-2",
+        "className": "flex w-full justify-between hover:cursor-pointer",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 261,
+        "y": 364,
+        "width": 1059,
+        "height": 28
+      },
+      {
+        "text": "Shipping Method",
+        "id": "headlessui-disclosure-button-v-0-4",
+        "className": "flex w-full justify-between hover:cursor-pointer",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 261,
+        "y": 440,
+        "width": 1059,
+        "height": 28
+      },
+      {
+        "text": "CAPI Token Meta Ads",
+        "id": "headlessui-disclosure-button-v-0-6",
+        "className": "flex w-full justify-between hover:cursor-pointer",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 261,
+        "y": 516,
+        "width": 1059,
+        "height": 28
+      },
+      {
+        "text": "Bayar",
+        "id": "",
+        "className": "flik-button px-12",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1740,
+        "y": 961,
+        "width": 132,
+        "height": 40
+      },
+      {
+        "text": "Sebelumnya",
+        "id": "",
+        "className": "flik-button-secondary min-w-[240px] bg-white text-[#002D5D] cursor-not-allowed border-none",
+        "type": "submit",
+        "disabled": true,
+        "visible": true,
+        "x": 245,
+        "y": 1068,
+        "width": 240,
+        "height": 42
+      },
+      {
+        "text": "Selanjutnya",
+        "id": "",
+        "className": "flik-button-secondary min-w-[240px] bg-white text-[#002D5D] border-[#002D5D]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1389,
+        "y": 1068,
+        "width": 240,
+        "height": 42
+      },
+      {
+        "text": "Submit",
+        "id": "",
+        "className": "flex min-w-[240px] flex-row items-center justify-center flik-button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1649,
+        "y": 1068,
+        "width": 240,
+        "height": 42
+      }
+    ],
+    "inputs": [],
+    "tables": [],
+    "links": []
+  },
+  {
+    "page": "invoice",
+    "url": "/flik-checkout/invoice/",
+    "currentUrl": "https://merchant.flik.co.id/flik-checkout/invoice/",
+    "buttons": [
+      {
+        "text": "",
+        "id": "",
+        "className": "",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 12,
+        "y": 20,
+        "width": 24,
+        "height": 28
+      },
+      {
+        "text": "Beli Kredit",
+        "id": "",
+        "className": "flik-button flik-button-sm !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1339,
+        "y": 17,
+        "width": 89,
+        "height": 32
+      },
+      {
+        "text": "Produk Kami",
+        "id": "",
+        "className": "flik-button flik-button-sm flex items-center gap-2 !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1454,
+        "y": 17,
+        "width": 128,
+        "height": 32
+      },
+      {
+        "text": "",
+        "id": "menuSettingButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1615,
+        "y": 21,
+        "width": 24,
+        "height": 24
+      },
+      {
+        "text": "Flik Sanity Store",
+        "id": "menuProfileButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1711,
+        "y": 21,
+        "width": 193,
+        "height": 24
+      },
+      {
+        "text": "Salin link",
+        "id": "",
+        "className": "flik-button-light flex items-center justify-center gap-2 text-xs",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1636,
+        "y": 215,
+        "width": 111,
+        "height": 38
+      },
+      {
+        "text": "Salin link",
+        "id": "",
+        "className": "flik-button-light flex items-center justify-center gap-2 text-xs",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1636,
+        "y": 285,
+        "width": 111,
+        "height": 38
+      },
+      {
+        "text": "Salin link",
+        "id": "",
+        "className": "flik-button-light flex items-center justify-center gap-2 text-xs",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1636,
+        "y": 355,
+        "width": 111,
+        "height": 38
+      },
+      {
+        "text": "Salin link",
+        "id": "",
+        "className": "flik-button-light flex items-center justify-center gap-2 text-xs",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1636,
+        "y": 425,
+        "width": 111,
+        "height": 38
+      },
+      {
+        "text": "Salin link",
+        "id": "",
+        "className": "flik-button-light flex items-center justify-center gap-2 text-xs",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1636,
+        "y": 495,
+        "width": 111,
+        "height": 38
+      },
+      {
+        "text": "Salin link",
+        "id": "",
+        "className": "flik-button-light flex items-center justify-center gap-2 text-xs",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1636,
+        "y": 565,
+        "width": 111,
+        "height": 38
+      },
+      {
+        "text": "Salin link",
+        "id": "",
+        "className": "flik-button-light flex items-center justify-center gap-2 text-xs",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1636,
+        "y": 635,
+        "width": 111,
+        "height": 38
+      },
+      {
+        "text": "Salin link",
+        "id": "",
+        "className": "flik-button-light flex items-center justify-center gap-2 text-xs",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1636,
+        "y": 705,
+        "width": 111,
+        "height": 38
+      },
+      {
+        "text": "Salin link",
+        "id": "",
+        "className": "flik-button-light flex items-center justify-center gap-2 text-xs",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1636,
+        "y": 775,
+        "width": 111,
+        "height": 38
+      },
+      {
+        "text": "Salin link",
+        "id": "",
+        "className": "flik-button-light flex items-center justify-center gap-2 text-xs",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1636,
+        "y": 845,
+        "width": 111,
+        "height": 38
+      },
+      {
+        "text": "Prev",
+        "id": "",
+        "className": "ml-0 flex h-8 items-center justify-center gap-1 border border-gray-300 bg-white px-3 leading-tight t",
+        "type": "submit",
+        "disabled": true,
+        "visible": true,
+        "x": 1600,
+        "y": 924,
+        "width": 57,
+        "height": 32
+      },
+      {
+        "text": "1",
+        "id": "",
+        "className": "h-8 items-center justify-center border border-r-0 border-gray-200 px-3 text-sm leading-tight dark:bo",
+        "type": "submit",
+        "disabled": true,
+        "visible": true,
+        "x": 1657,
+        "y": 924,
+        "width": 29,
+        "height": 32
+      },
+      {
+        "text": "2",
+        "id": "",
+        "className": "h-8 items-center justify-center border border-r-0 border-gray-200 bg-white px-3 text-sm leading-tigh",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1687,
+        "y": 924,
+        "width": 33,
+        "height": 32
+      },
+      {
+        "text": "3",
+        "id": "",
+        "className": "h-8 items-center justify-center border border-r-0 border-gray-200 bg-white px-3 text-sm leading-tigh",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1720,
+        "y": 924,
+        "width": 33,
+        "height": 32
+      },
+      {
+        "text": "4",
+        "id": "",
+        "className": "h-8 items-center justify-center border border-r-0 border-gray-200 bg-white px-3 text-sm leading-tigh",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1753,
+        "y": 924,
+        "width": 34,
+        "height": 32
+      },
+      {
+        "text": "5",
+        "id": "",
+        "className": "h-8 items-center justify-center border border-r-0 border-gray-200 bg-white px-3 text-sm leading-tigh",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1786,
+        "y": 924,
+        "width": 34,
+        "height": 32
+      },
+      {
+        "text": "Next",
+        "id": "",
+        "className": "ml-0 flex h-8 items-center justify-center gap-1 border border-gray-300 bg-white px-3 leading-tight t",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1820,
+        "y": 924,
+        "width": 60,
+        "height": 32
+      }
+    ],
+    "inputs": [
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "text",
+        "name": "",
+        "placeholder": "Cari data order",
+        "visible": true
+      }
+    ],
+    "tables": [
+      {
+        "headerCount": 6,
+        "rowCount": 10,
+        "headers": [
+          "ID Cart",
+          "Order/Nama Cart",
+          "Shopper",
+          "Tanggal Dibuat",
+          "Total",
+          "Link Cart"
+        ]
+      }
+    ],
+    "links": []
+  },
+  {
+    "page": "order-form",
+    "url": "/flik-checkout/order-form/list/",
+    "currentUrl": "https://merchant.flik.co.id/flik-checkout/order-form/list/",
+    "buttons": [
+      {
+        "text": "",
+        "id": "",
+        "className": "",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 12,
+        "y": 20,
+        "width": 24,
+        "height": 28
+      },
+      {
+        "text": "Beli Kredit",
+        "id": "",
+        "className": "flik-button flik-button-sm !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1339,
+        "y": 17,
+        "width": 89,
+        "height": 32
+      },
+      {
+        "text": "Produk Kami",
+        "id": "",
+        "className": "flik-button flik-button-sm flex items-center gap-2 !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1454,
+        "y": 17,
+        "width": 128,
+        "height": 32
+      },
+      {
+        "text": "",
+        "id": "menuSettingButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1615,
+        "y": 21,
+        "width": 24,
+        "height": 24
+      },
+      {
+        "text": "Flik Sanity Store",
+        "id": "menuProfileButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1711,
+        "y": 21,
+        "width": 193,
+        "height": 24
+      },
+      {
+        "text": "Status",
+        "id": "",
+        "className": "flik-button-secondary relative flex h-[46px] w-full items-center gap-2 truncate border pl-3.5 pr-7 t",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1604,
+        "y": 100,
+        "width": 120,
+        "height": 46
+      },
+      {
+        "text": "Buat Order Form",
+        "id": "",
+        "className": "flik-button h-[46px] w-full text-center md:w-auto md:text-left",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1732,
+        "y": 100,
+        "width": 148,
+        "height": 46
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1715,
+        "y": 211,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1715,
+        "y": 211,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1715,
+        "y": 264,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1715,
+        "y": 264,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1715,
+        "y": 317,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1715,
+        "y": 317,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1715,
+        "y": 370,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1715,
+        "y": 370,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1715,
+        "y": 423,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1715,
+        "y": 423,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1715,
+        "y": 476,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1715,
+        "y": 476,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1715,
+        "y": 529,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1715,
+        "y": 529,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Prev",
+        "id": "",
+        "className": "ml-0 flex h-8 items-center justify-center gap-1 border border-gray-300 bg-white px-3 leading-tight t",
+        "type": "submit",
+        "disabled": true,
+        "visible": true,
+        "x": 1734,
+        "y": 599,
+        "width": 57,
+        "height": 32
+      },
+      {
+        "text": "1",
+        "id": "",
+        "className": "h-8 items-center justify-center border border-r-0 border-gray-200 px-3 text-sm leading-tight dark:bo",
+        "type": "submit",
+        "disabled": true,
+        "visible": true,
+        "x": 1791,
+        "y": 599,
+        "width": 29,
+        "height": 32
+      },
+      {
+        "text": "Next",
+        "id": "",
+        "className": "ml-0 flex h-8 items-center justify-center gap-1 border border-gray-300 bg-white px-3 leading-tight t",
+        "type": "submit",
+        "disabled": true,
+        "visible": true,
+        "x": 1820,
+        "y": 599,
+        "width": 60,
+        "height": 32
+      }
+    ],
+    "inputs": [
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "text",
+        "name": "",
+        "placeholder": "Cari order form",
+        "visible": true
+      }
+    ],
+    "tables": [
+      {
+        "headerCount": 7,
+        "rowCount": 7,
+        "headers": [
+          "Order Form",
+          "Visitors",
+          "Page Views",
+          "Data Masuk",
+          "Paid",
+          "Status",
+          "Action"
+        ]
+      }
+    ],
+    "links": []
+  },
+  {
+    "page": "toko-offline",
+    "url": "/flik-checkout/toko-offline/",
+    "currentUrl": "https://merchant.flik.co.id/flik-checkout/toko-offline/",
+    "buttons": [
+      {
+        "text": "",
+        "id": "",
+        "className": "",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 12,
+        "y": 20,
+        "width": 24,
+        "height": 28
+      },
+      {
+        "text": "Beli Kredit",
+        "id": "",
+        "className": "flik-button flik-button-sm !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1339,
+        "y": 17,
+        "width": 89,
+        "height": 32
+      },
+      {
+        "text": "Produk Kami",
+        "id": "",
+        "className": "flik-button flik-button-sm flex items-center gap-2 !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1454,
+        "y": 17,
+        "width": 128,
+        "height": 32
+      },
+      {
+        "text": "",
+        "id": "menuSettingButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1615,
+        "y": 21,
+        "width": 24,
+        "height": 24
+      },
+      {
+        "text": "Flik Sanity Store",
+        "id": "menuProfileButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1711,
+        "y": 21,
+        "width": 193,
+        "height": 24
+      },
+      {
+        "text": "Ajukan Segera hadir",
+        "id": "",
+        "className": "relative cursor-not-allowed rounded-lg border bg-[#111928]/50 px-10 py-2.5 text-sm font-medium leadi",
+        "type": "button",
+        "disabled": true,
+        "visible": true,
+        "x": 1761,
+        "y": 95,
+        "width": 127,
+        "height": 40
+      },
+      {
+        "text": "Role",
+        "id": "",
+        "className": "flik-button-secondary relative flex h-[46px] w-full items-center gap-2 truncate border pl-3.5 pr-7 t",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1772,
+        "y": 194,
+        "width": 108,
+        "height": 46
+      },
+      {
+        "text": "Nama",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 326,
+        "y": 269,
+        "width": 841,
+        "height": 16
+      },
+      {
+        "text": "Email",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1215,
+        "y": 269,
+        "width": 154,
+        "height": 16
+      },
+      {
+        "text": "Status",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1416,
+        "y": 269,
+        "width": 102,
+        "height": 16
+      },
+      {
+        "text": "Role",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1566,
+        "y": 269,
+        "width": 102,
+        "height": 16
+      },
+      {
+        "text": "Tanggal Pembuatan",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-pointer justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1716,
+        "y": 269,
+        "width": 139,
+        "height": 16
+      },
+      {
+        "text": "Prev",
+        "id": "",
+        "className": "ml-0 flex h-8 items-center justify-center gap-1 border border-gray-300 bg-white px-3 leading-tight t",
+        "type": "submit",
+        "disabled": true,
+        "visible": true,
+        "x": 1734,
+        "y": 630,
+        "width": 57,
+        "height": 32
+      },
+      {
+        "text": "1",
+        "id": "",
+        "className": "h-8 items-center justify-center border border-r-0 border-gray-200 px-3 text-sm leading-tight dark:bo",
+        "type": "submit",
+        "disabled": true,
+        "visible": true,
+        "x": 1791,
+        "y": 630,
+        "width": 29,
+        "height": 32
+      },
+      {
+        "text": "Next",
+        "id": "",
+        "className": "ml-0 flex h-8 items-center justify-center gap-1 border border-gray-300 bg-white px-3 leading-tight t",
+        "type": "submit",
+        "disabled": true,
+        "visible": true,
+        "x": 1820,
+        "y": 630,
+        "width": 60,
+        "height": 32
+      }
+    ],
+    "inputs": [
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "text",
+        "name": "",
+        "placeholder": "Cari Nama Kasir atau Email",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      }
+    ],
+    "tables": [
+      {
+        "headerCount": 5,
+        "rowCount": 5,
+        "headers": [
+          "Nama",
+          "Email",
+          "Status",
+          "Role",
+          "Tanggal Pembuatan"
+        ]
+      }
+    ],
+    "links": []
+  },
+  {
+    "page": "pengiriman",
+    "url": "/flik-shipping/pengirim/",
+    "currentUrl": "https://merchant.flik.co.id/flik-shipping/pengirim/",
+    "buttons": [
+      {
+        "text": "",
+        "id": "",
+        "className": "",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 12,
+        "y": 20,
+        "width": 24,
+        "height": 28
+      },
+      {
+        "text": "Semua",
+        "id": "",
+        "className": "flik-button-secondary relative flex h-[46px] w-full items-center gap-2 truncate border pl-3.5 pr-7 t",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 371,
+        "y": 18,
+        "width": 84,
+        "height": 30
+      },
+      {
+        "text": "Beli Kredit",
+        "id": "",
+        "className": "flik-button flik-button-sm !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1339,
+        "y": 17,
+        "width": 89,
+        "height": 32
+      },
+      {
+        "text": "Produk Kami",
+        "id": "",
+        "className": "flik-button flik-button-sm flex items-center gap-2 !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1454,
+        "y": 17,
+        "width": 128,
+        "height": 32
+      },
+      {
+        "text": "",
+        "id": "menuSettingButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1615,
+        "y": 21,
+        "width": 24,
+        "height": 24
+      },
+      {
+        "text": "Flik Sanity Store",
+        "id": "menuProfileButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1711,
+        "y": 21,
+        "width": 193,
+        "height": 24
+      },
+      {
+        "text": "Warehouse",
+        "id": "",
+        "className": "flik-button-secondary relative flex h-[46px] w-full items-center gap-2 truncate border pl-3.5 pr-7 t",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 945,
+        "y": 100,
+        "width": 180,
+        "height": 46
+      },
+      {
+        "text": "Layanan",
+        "id": "",
+        "className": "flik-button-secondary relative flex h-[46px] w-full items-center gap-2 truncate border pl-3.5 pr-7 t",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1391,
+        "y": 100,
+        "width": 150,
+        "height": 46
+      },
+      {
+        "text": "Status",
+        "id": "",
+        "className": "flik-button-secondary relative flex h-[46px] w-full items-center gap-2 truncate border pl-3.5 pr-7 t",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1549,
+        "y": 100,
+        "width": 150,
+        "height": 46
+      },
+      {
+        "text": "Buat Pengiriman",
+        "id": "create-order",
+        "className": "flik-button h-[46px] w-full text-center md:w-auto md:text-left",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1707,
+        "y": 100,
+        "width": 173,
+        "height": 46
+      },
+      {
+        "text": "Nomor Batch",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 294,
+        "y": 174,
+        "width": 90,
+        "height": 16
+      },
+      {
+        "text": "Tanggal Dibuat",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-center",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 432,
+        "y": 174,
+        "width": 159,
+        "height": 16
+      },
+      {
+        "text": "Alamat Pickup",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 638,
+        "y": 174,
+        "width": 167,
+        "height": 16
+      },
+      {
+        "text": "Layanan",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-center",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 853,
+        "y": 174,
+        "width": 224,
+        "height": 16
+      },
+      {
+        "text": "Order COD",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1125,
+        "y": 174,
+        "width": 117,
+        "height": 16
+      },
+      {
+        "text": "Order Non COD",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1290,
+        "y": 174,
+        "width": 90,
+        "height": 16
+      },
+      {
+        "text": "Pembayaran",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1428,
+        "y": 174,
+        "width": 73,
+        "height": 16
+      },
+      {
+        "text": "Sumber",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1549,
+        "y": 174,
+        "width": 93,
+        "height": 16
+      },
+      {
+        "text": "Status",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1691,
+        "y": 174,
+        "width": 155,
+        "height": 16
+      },
+      {
+        "text": "Aksi",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 174,
+        "width": 37,
+        "height": 16
+      },
+      {
+        "text": "Jl. Sukaraja II No.15, Sukaraja, Kec. Cicendo, Kota Bandung, Jawa Barat 40175, I",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 227,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 218,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 218,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Jl. Sukaraja II No.15, Sukaraja, Kec. Cicendo, Kota Bandung, Jawa Barat 40175, I",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 296,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 287,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 287,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Jl. Sukaraja II No.15, Sukaraja, Kec. Cicendo, Kota Bandung, Jawa Barat 40175, I",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 365,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 356,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 356,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Jl. Sukaraja II No.15, Sukaraja, Kec. Cicendo, Kota Bandung, Jawa Barat 40175, I",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 434,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 425,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 425,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Jl. Sukaraja II No.15, Sukaraja, Kec. Cicendo, Kota Bandung, Jawa Barat 40175, I",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 503,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 494,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 494,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Jl. Raya Cilandak KKO No.129 13, RT.13/RW.5, Cilandak Tim., Ps. Minggu, Kota Jak",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 572,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 563,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 563,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Jl. Raya Cilandak KKO No.129 13, RT.13/RW.5, Cilandak Tim., Ps. Minggu, Kota Jak",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 641,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 632,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 632,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Jl. Raya Cilandak KKO No.129 13, RT.13/RW.5, Cilandak Tim., Ps. Minggu, Kota Jak",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 710,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 701,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 701,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "GoWork\nArkadia Green Park, Tower G, 8th Floor, Jl. TB Simatupang No.Kav. 88, Keb",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 779,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 770,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 770,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Jl. Raya Cilandak KKO No.129 13, RT.13/RW.5, Cilandak Tim., Ps. Minggu, Kota Jak",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 848,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 839,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 839,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Prev",
+        "id": "",
+        "className": "ml-0 flex h-8 items-center justify-center gap-1 border border-gray-300 bg-white px-3 leading-tight t",
+        "type": "submit",
+        "disabled": true,
+        "visible": true,
+        "x": 1667,
+        "y": 932,
+        "width": 57,
+        "height": 32
+      },
+      {
+        "text": "1",
+        "id": "",
+        "className": "h-8 items-center justify-center border border-r-0 border-gray-200 px-3 text-sm leading-tight dark:bo",
+        "type": "submit",
+        "disabled": true,
+        "visible": true,
+        "x": 1724,
+        "y": 932,
+        "width": 29,
+        "height": 32
+      },
+      {
+        "text": "2",
+        "id": "",
+        "className": "h-8 items-center justify-center border border-r-0 border-gray-200 bg-white px-3 text-sm leading-tigh",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1754,
+        "y": 932,
+        "width": 33,
+        "height": 32
+      },
+      {
+        "text": "3",
+        "id": "",
+        "className": "h-8 items-center justify-center border border-r-0 border-gray-200 bg-white px-3 text-sm leading-tigh",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1787,
+        "y": 932,
+        "width": 33,
+        "height": 32
+      },
+      {
+        "text": "Next",
+        "id": "",
+        "className": "ml-0 flex h-8 items-center justify-center gap-1 border border-gray-300 bg-white px-3 leading-tight t",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1820,
+        "y": 932,
+        "width": 60,
+        "height": 32
+      }
+    ],
+    "inputs": [
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "text",
+        "name": "",
+        "placeholder": "Cari data order",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "filterDateButton",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      }
+    ],
+    "tables": [
+      {
+        "headerCount": 4,
+        "rowCount": 1,
+        "headers": [
+          "Pencairan",
+          "COD Fee",
+          "Min. COD Fee",
+          "Kamu menerima"
+        ]
+      },
+      {
+        "headerCount": 10,
+        "rowCount": 10,
+        "headers": [
+          "Nomor Batch",
+          "Tanggal Dibuat",
+          "Alamat Pickup",
+          "Layanan",
+          "Order COD",
+          "Order Non COD",
+          "Pembayaran",
+          "Sumber",
+          "Status",
+          "Aksi"
+        ]
+      }
+    ],
+    "links": []
+  },
+  {
+    "page": "multiple-warehouse",
+    "url": "/flik-shipping/multiple-warehouse/",
+    "currentUrl": "https://merchant.flik.co.id/flik-shipping/multiple-warehouse/",
+    "buttons": [
+      {
+        "text": "",
+        "id": "",
+        "className": "",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 12,
+        "y": 20,
+        "width": 24,
+        "height": 28
+      },
+      {
+        "text": "Beli Kredit",
+        "id": "",
+        "className": "flik-button flik-button-sm !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1339,
+        "y": 17,
+        "width": 89,
+        "height": 32
+      },
+      {
+        "text": "Produk Kami",
+        "id": "",
+        "className": "flik-button flik-button-sm flex items-center gap-2 !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1454,
+        "y": 17,
+        "width": 128,
+        "height": 32
+      },
+      {
+        "text": "",
+        "id": "menuSettingButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1615,
+        "y": 21,
+        "width": 24,
+        "height": 24
+      },
+      {
+        "text": "Flik Sanity Store",
+        "id": "menuProfileButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1711,
+        "y": 21,
+        "width": 193,
+        "height": 24
+      },
+      {
+        "text": "Warehouse",
+        "id": "",
+        "className": "flik-button-secondary relative flex h-[46px] w-full items-center gap-2 truncate border pl-3.5 pr-7 t",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 945,
+        "y": 100,
+        "width": 180,
+        "height": 46
+      },
+      {
+        "text": "Layanan",
+        "id": "",
+        "className": "flik-button-secondary relative flex h-[46px] w-full items-center gap-2 truncate border pl-3.5 pr-7 t",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1391,
+        "y": 100,
+        "width": 150,
+        "height": 46
+      },
+      {
+        "text": "Status",
+        "id": "",
+        "className": "flik-button-secondary relative flex h-[46px] w-full items-center gap-2 truncate border pl-3.5 pr-7 t",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1549,
+        "y": 100,
+        "width": 150,
+        "height": 46
+      },
+      {
+        "text": "Buat Pengiriman",
+        "id": "create-order",
+        "className": "flik-button h-[46px] w-full text-center md:w-auto md:text-left",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1707,
+        "y": 100,
+        "width": 173,
+        "height": 46
+      },
+      {
+        "text": "Nomor Batch",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 294,
+        "y": 174,
+        "width": 90,
+        "height": 16
+      },
+      {
+        "text": "Tanggal Dibuat",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-center",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 432,
+        "y": 174,
+        "width": 159,
+        "height": 16
+      },
+      {
+        "text": "Alamat Pickup",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 638,
+        "y": 174,
+        "width": 167,
+        "height": 16
+      },
+      {
+        "text": "Layanan",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-center",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 853,
+        "y": 174,
+        "width": 224,
+        "height": 16
+      },
+      {
+        "text": "Order COD",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1125,
+        "y": 174,
+        "width": 117,
+        "height": 16
+      },
+      {
+        "text": "Order Non COD",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1290,
+        "y": 174,
+        "width": 90,
+        "height": 16
+      },
+      {
+        "text": "Pembayaran",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1428,
+        "y": 174,
+        "width": 73,
+        "height": 16
+      },
+      {
+        "text": "Sumber",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1549,
+        "y": 174,
+        "width": 93,
+        "height": 16
+      },
+      {
+        "text": "Status",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1691,
+        "y": 174,
+        "width": 155,
+        "height": 16
+      },
+      {
+        "text": "Aksi",
+        "id": "",
+        "className": "flex w-full items-center gap-2 cursor-default justify-start",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 174,
+        "width": 37,
+        "height": 16
+      },
+      {
+        "text": "Jl. Sukaraja II No.15, Sukaraja, Kec. Cicendo, Kota Bandung, Jawa Barat 40175, I",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 227,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 218,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 218,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Jl. Sukaraja II No.15, Sukaraja, Kec. Cicendo, Kota Bandung, Jawa Barat 40175, I",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 296,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 287,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 287,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Jl. Sukaraja II No.15, Sukaraja, Kec. Cicendo, Kota Bandung, Jawa Barat 40175, I",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 365,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 356,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 356,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Jl. Sukaraja II No.15, Sukaraja, Kec. Cicendo, Kota Bandung, Jawa Barat 40175, I",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 434,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 425,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 425,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Jl. Sukaraja II No.15, Sukaraja, Kec. Cicendo, Kota Bandung, Jawa Barat 40175, I",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 503,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 494,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 494,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Jl. Raya Cilandak KKO No.129 13, RT.13/RW.5, Cilandak Tim., Ps. Minggu, Kota Jak",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 572,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 563,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 563,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Jl. Raya Cilandak KKO No.129 13, RT.13/RW.5, Cilandak Tim., Ps. Minggu, Kota Jak",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 641,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 632,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 632,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Jl. Raya Cilandak KKO No.129 13, RT.13/RW.5, Cilandak Tim., Ps. Minggu, Kota Jak",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 710,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 701,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 701,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "GoWork\nArkadia Green Park, Tower G, 8th Floor, Jl. TB Simatupang No.Kav. 88, Keb",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 779,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 770,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 770,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Jl. Raya Cilandak KKO No.129 13, RT.13/RW.5, Cilandak Tim., Ps. Minggu, Kota Jak",
+        "id": "",
+        "className": "flex items-center gap-1",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 639,
+        "y": 848,
+        "width": 166,
+        "height": 20
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "popover__button",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 839,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "",
+        "id": "",
+        "className": "text-bg-blue-600 flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 focus:border focus",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1894,
+        "y": 839,
+        "width": 36,
+        "height": 36
+      },
+      {
+        "text": "Prev",
+        "id": "",
+        "className": "ml-0 flex h-8 items-center justify-center gap-1 border border-gray-300 bg-white px-3 leading-tight t",
+        "type": "submit",
+        "disabled": true,
+        "visible": true,
+        "x": 1667,
+        "y": 932,
+        "width": 57,
+        "height": 32
+      },
+      {
+        "text": "1",
+        "id": "",
+        "className": "h-8 items-center justify-center border border-r-0 border-gray-200 px-3 text-sm leading-tight dark:bo",
+        "type": "submit",
+        "disabled": true,
+        "visible": true,
+        "x": 1724,
+        "y": 932,
+        "width": 29,
+        "height": 32
+      },
+      {
+        "text": "2",
+        "id": "",
+        "className": "h-8 items-center justify-center border border-r-0 border-gray-200 bg-white px-3 text-sm leading-tigh",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1754,
+        "y": 932,
+        "width": 33,
+        "height": 32
+      },
+      {
+        "text": "3",
+        "id": "",
+        "className": "h-8 items-center justify-center border border-r-0 border-gray-200 bg-white px-3 text-sm leading-tigh",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1787,
+        "y": 932,
+        "width": 33,
+        "height": 32
+      },
+      {
+        "text": "Next",
+        "id": "",
+        "className": "ml-0 flex h-8 items-center justify-center gap-1 border border-gray-300 bg-white px-3 leading-tight t",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1820,
+        "y": 932,
+        "width": 60,
+        "height": 32
+      }
+    ],
+    "inputs": [
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "text",
+        "name": "",
+        "placeholder": "Cari data order",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "filterDateButton",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      }
+    ],
+    "tables": [
+      {
+        "headerCount": 4,
+        "rowCount": 1,
+        "headers": [
+          "Pencairan",
+          "COD Fee",
+          "Min. COD Fee",
+          "Kamu menerima"
+        ]
+      },
+      {
+        "headerCount": 10,
+        "rowCount": 10,
+        "headers": [
+          "Nomor Batch",
+          "Tanggal Dibuat",
+          "Alamat Pickup",
+          "Layanan",
+          "Order COD",
+          "Order Non COD",
+          "Pembayaran",
+          "Sumber",
+          "Status",
+          "Aksi"
+        ]
+      }
+    ],
+    "links": []
+  },
+  {
+    "page": "lacak-pengiriman",
+    "url": "/flik-shipping/lacak-pengiriman/",
+    "currentUrl": "https://merchant.flik.co.id/flik-shipping/lacak-pengiriman/",
+    "buttons": [
+      {
+        "text": "",
+        "id": "",
+        "className": "",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 12,
+        "y": 20,
+        "width": 24,
+        "height": 28
+      },
+      {
+        "text": "Beli Kredit",
+        "id": "",
+        "className": "flik-button flik-button-sm !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1339,
+        "y": 17,
+        "width": 89,
+        "height": 32
+      },
+      {
+        "text": "Produk Kami",
+        "id": "",
+        "className": "flik-button flik-button-sm flex items-center gap-2 !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1454,
+        "y": 17,
+        "width": 128,
+        "height": 32
+      },
+      {
+        "text": "",
+        "id": "menuSettingButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1615,
+        "y": 21,
+        "width": 24,
+        "height": 24
+      },
+      {
+        "text": "Flik Sanity Store",
+        "id": "menuProfileButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1711,
+        "y": 21,
+        "width": 193,
+        "height": 24
+      },
+      {
+        "text": "Cek AWB",
+        "id": "",
+        "className": "flik-button w-full cursor-not-allowed opacity-50",
+        "type": "submit",
+        "disabled": true,
+        "visible": true,
+        "x": 261,
+        "y": 218,
+        "width": 1627,
+        "height": 40
+      }
+    ],
+    "inputs": [
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "awb-input",
+        "name": "",
+        "placeholder": "Masukkan Nomor AWB",
+        "visible": true
+      }
+    ],
+    "tables": [],
+    "links": []
+  },
+  {
+    "page": "pengaturan-pengiriman",
+    "url": "/flik-shipping/pengaturan-pengiriman/",
+    "currentUrl": "https://merchant.flik.co.id/flik-shipping/pengaturan-pengiriman/",
+    "buttons": [
+      {
+        "text": "",
+        "id": "",
+        "className": "",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 12,
+        "y": 20,
+        "width": 24,
+        "height": 28
+      },
+      {
+        "text": "Beli Kredit",
+        "id": "",
+        "className": "flik-button flik-button-sm !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1324,
+        "y": 17,
+        "width": 89,
+        "height": 32
+      },
+      {
+        "text": "Produk Kami",
+        "id": "",
+        "className": "flik-button flik-button-sm flex items-center gap-2 !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1439,
+        "y": 17,
+        "width": 128,
+        "height": 32
+      },
+      {
+        "text": "",
+        "id": "menuSettingButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1600,
+        "y": 21,
+        "width": 24,
+        "height": 24
+      },
+      {
+        "text": "Flik Sanity Store",
+        "id": "menuProfileButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1696,
+        "y": 21,
+        "width": 193,
+        "height": 24
+      },
+      {
+        "text": "Simpan",
+        "id": "",
+        "className": "w-[200px] text-center flik-button",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1689,
+        "y": 1249,
+        "width": 200,
+        "height": 40
+      }
+    ],
+    "inputs": [
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-ID Express",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-5eac6f8f-c7f1-4fc8-9d3e-98eb57a65afe",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-0757055f-f5ba-44f5-bef2-51cbfc2d5a13",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-10602047-03aa-430d-a4a5-ea684726ee51",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-RPX",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-c0dbd370-765d-471b-8142-3fa76b77382f",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-d5a6b0be-123f-41fb-855d-3cb23ddc40c6",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-57099f04-10b9-49e6-9cc6-a0b0baf40390",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-c21e231e-8f4e-43fb-b607-f3894c1e3593",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-4fcbf099-f995-471d-9f3c-4ecd3778e0c4",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-SiCepat",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-6271b2aa-562d-4a68-bda0-cdc306db2082",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-933fbd90-93ce-44f6-b3e6-7afb0d98344f",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-bd85fbe1-41f9-4326-81b5-2b111d8b0035",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-JNE",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-e84a3ccc-058a-41ec-9894-c58f8b515582",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-660d8ce0-d0f9-4e8b-9ba9-0fbb172fa08f",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-9f123ecc-a499-4de2-aef7-4e0c5b86489a",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-d4c66173-3f7e-4e42-93d4-dbd13b1794d2",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-MrSpeedy",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-bddf8895-5368-465a-bb0a-0377f034f3c1",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-fb85a06c-bb90-4d83-befb-d2f0714bc5a2",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-AnterAja",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-63c4f05e-60e0-4679-8f80-d07b30a58049",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-d31f406d-d2ed-469e-b76f-ad244cadbc7f",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-920b816f-bcd4-4411-b867-65c28982e159",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-J&T",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-f77d1cef-7fae-4174-bde8-887243a33de5",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-6cfb7e03-1e3d-4fdc-bac7-edbeef3d48d9",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-29f2a6e9-5dd6-4b8f-ba98-51d9885ee9d6",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-TIKI",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-d4a2793e-fad2-4504-89bd-70ba8246b77a",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-d0dd25fd-2eeb-4f04-ae18-d1b38a404faf",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-7e38b0f2-d470-48a3-958f-dc984a57b0cb",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-83cd4b34-a3d1-450e-a99f-3cc7613538ff",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-Lion Parcel",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-0756c265-e78f-4113-9e78-91a74d352fc2",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-51d2a3d6-9329-40f0-b930-51b625ccbb6c",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-6f57dfea-3bfc-4379-9249-72c61eba03fe",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-71464982-8c5f-47af-8229-2a44533b6c38",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-SPX Express",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-81227c73-70b2-48bc-b7ee-6aa22762c872",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-8e1fc1da-7d5c-4086-8fea-3b8e73b1ba8d",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-Paxel",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-d175d5be-2659-4f9f-a50b-e13171132701",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-e317fa63-bd73-4e31-95a4-4218ab7f39f0",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-7bc34e3f-3925-489f-8e81-bb13875f6857",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-GoSend",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-a28f340c-90d7-49ef-99bb-3e14a37f9ec5",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-7fe8a64a-3e4f-494c-8162-f3fe0df3b04a",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-Grab",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-b690d8de-fbfb-44a4-960a-04417a571a5b",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-9f0a79da-a88f-4e29-a395-9bfde2f942a4",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-5e954929-b95a-400d-8ec6-ddf3cafb6514",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-NinjaExpress",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-5f0f7499-1077-4233-b14b-d3e578c936e3",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-5f0f7499-1077-4233-b14b-d3e578c936e2",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-5f0f7499-1077-4233-b14b-d3e578c936e4",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-5f0f7499-1077-4233-b14b-d3e578c936e1",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-SAP",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-7e107fd8-f524-4c5a-a899-4e568d4b7967",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-918303d6-1a21-4f06-b758-aabc1b2a6b42",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-fdc2d07f-708d-4784-87d0-8fe92d535609",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-dd8453be-d965-48f5-94a6-63c0107d69f1",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-Lalamove",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-c47a5949-e83a-4ad4-b489-29221404a209",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-a41174a7-b255-49e2-8f16-efbff1206663",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-39e92cb3-e306-4db4-90b1-8cabb3d610a8",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "INPUT",
+        "type": "checkbox",
+        "id": "checkbox-28b8d47a-612e-49dc-9537-ca79bfa22a0b",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      }
+    ],
+    "tables": [],
+    "links": []
+  },
+  {
+    "page": "cek-red-zone",
+    "url": "/jagokurir/cek-red-zone/",
+    "currentUrl": "https://merchant.flik.co.id/jagokurir/cek-red-zone/",
+    "buttons": [
+      {
+        "text": "",
+        "id": "",
+        "className": "",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 12,
+        "y": 20,
+        "width": 24,
+        "height": 28
+      },
+      {
+        "text": "Beli Kredit",
+        "id": "",
+        "className": "flik-button flik-button-sm !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1339,
+        "y": 17,
+        "width": 89,
+        "height": 32
+      },
+      {
+        "text": "Produk Kami",
+        "id": "",
+        "className": "flik-button flik-button-sm flex items-center gap-2 !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1454,
+        "y": 17,
+        "width": 128,
+        "height": 32
+      },
+      {
+        "text": "",
+        "id": "menuSettingButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1615,
+        "y": 21,
+        "width": 24,
+        "height": 24
+      },
+      {
+        "text": "Flik Sanity Store",
+        "id": "menuProfileButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1711,
+        "y": 21,
+        "width": 193,
+        "height": 24
+      },
+      {
+        "text": "Check Area",
+        "id": "",
+        "className": "flik-button w-full md:w-auto",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1571,
+        "y": 100,
+        "width": 309,
+        "height": 42
+      }
+    ],
+    "inputs": [
+      {
+        "tagName": "INPUT",
+        "type": "text",
+        "id": "cityFrom",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      },
+      {
+        "tagName": "SELECT",
+        "type": "select-one",
+        "id": "input-address-postal-code",
+        "name": "",
+        "placeholder": "",
+        "visible": true
+      }
+    ],
+    "tables": [],
+    "links": []
+  },
+  {
+    "page": "bulk-purchase",
+    "url": "/bulk-purchase/",
+    "currentUrl": "https://merchant.flik.co.id/bulk-purchase/",
+    "buttons": [
+      {
+        "text": "",
+        "id": "",
+        "className": "",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 12,
+        "y": 20,
+        "width": 24,
+        "height": 28
+      },
+      {
+        "text": "Beli Kredit",
+        "id": "",
+        "className": "flik-button flik-button-sm !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1339,
+        "y": 17,
+        "width": 89,
+        "height": 32
+      },
+      {
+        "text": "Produk Kami",
+        "id": "",
+        "className": "flik-button flik-button-sm flex items-center gap-2 !bg-[#EBF5FF] text-[#1C64F2]",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 1454,
+        "y": 17,
+        "width": 128,
+        "height": 32
+      },
+      {
+        "text": "",
+        "id": "menuSettingButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1615,
+        "y": 21,
+        "width": 24,
+        "height": 24
+      },
+      {
+        "text": "Flik Sanity Store",
+        "id": "menuProfileButton",
+        "className": "flex items-center text-sm",
+        "type": "button",
+        "disabled": false,
+        "visible": true,
+        "x": 1711,
+        "y": 21,
+        "width": 193,
+        "height": 24
+      },
+      {
+        "text": "Project",
+        "id": "",
+        "className": "flex items-center gap-2 uppercase",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 295,
+        "y": 113,
+        "width": 78,
+        "height": 16
+      },
+      {
+        "text": "6951189512269",
+        "id": "",
+        "className": "line-clamp-1 flex items-center gap-2 font-sans text-sm font-normal leading-5 text-gray-800 hover:und",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 616,
+        "y": 157,
+        "width": 98,
+        "height": 20
+      },
+      {
+        "text": "6951189512269",
+        "id": "",
+        "className": "line-clamp-1 flex items-center gap-2 font-sans text-sm font-normal leading-5 text-gray-800 hover:und",
+        "type": "submit",
+        "disabled": false,
+        "visible": true,
+        "x": 616,
+        "y": 209,
+        "width": 98,
+        "height": 20
+      },
+      {
+        "text": "Prev",
+        "id": "",
+        "className": "ml-0 flex h-8 items-center justify-center gap-1 border border-gray-300 bg-white px-3 leading-tight t",
+        "type": "submit",
+        "disabled": true,
+        "visible": true,
+        "x": 1734,
+        "y": 270,
+        "width": 57,
+        "height": 32
+      },
+      {
+        "text": "1",
+        "id": "",
+        "className": "h-8 items-center justify-center border border-r-0 border-gray-200 px-3 text-sm leading-tight dark:bo",
+        "type": "submit",
+        "disabled": true,
+        "visible": true,
+        "x": 1791,
+        "y": 270,
+        "width": 29,
+        "height": 32
+      },
+      {
+        "text": "Next",
+        "id": "",
+        "className": "ml-0 flex h-8 items-center justify-center gap-1 border border-gray-300 bg-white px-3 leading-tight t",
+        "type": "submit",
+        "disabled": true,
+        "visible": true,
+        "x": 1820,
+        "y": 270,
+        "width": 60,
+        "height": 32
+      }
+    ],
+    "inputs": [],
+    "tables": [
+      {
+        "headerCount": 6,
+        "rowCount": 2,
+        "headers": [
+          "Project",
+          "SKU",
+          "FLIK Stock Terjual",
+          "Status",
+          "Total Bulk Purchase",
+          "Sisa Pembayaran"
+        ]
+      }
+    ],
+    "links": []
+  }
+]
